@@ -11,10 +11,9 @@ A program you installed by hand might already have a matching WinGet package. Wi
 
 **Checks can run daily. You decide what gets installed, updated or removed.** New versions appear in the app’s notification panel, without Windows notification pop-ups.
 
-<picture>
-  <source media="(prefers-color-scheme: dark)" srcset="docs/images/dark.png">
-  <img src="docs/images/light.png" alt="The All apps screen with sample installations, version numbers and update status">
-</picture>
+<p align="center">
+  <img src="docs/images/demo.gif" width="450" alt="Windows App Manager demo showing 7-Zip’s WinGet source, update and uninstall reviews, Firefox search, and in-app reminders">
+</p>
 
 [Light theme](docs/images/light.png) · [Dark theme](docs/images/dark.png) · [Find apps](docs/images/find-apps.png)
 
