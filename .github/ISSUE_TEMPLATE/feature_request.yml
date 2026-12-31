@@ -1,0 +1,23 @@
+name: Feature request
+description: Suggest a new workflow or improvement.
+labels: [enhancement]
+body:
+  - type: textarea
+    id: scenario
+    attributes:
+      label: What would you like to accomplish?
+      description: Describe the task, affected sources and any workaround you use today.
+    validations:
+      required: true
+  - type: textarea
+    id: proposal
+    attributes:
+      label: How should it work?
+      description: Include the steps and which changes should require confirmation.
+    validations:
+      required: true
+  - type: textarea
+    id: checks
+    attributes:
+      label: How could we check that it works?
+      description: Suggest an example and any edge cases. Omit private data.

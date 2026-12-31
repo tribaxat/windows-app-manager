@@ -1,0 +1,8 @@
+* text=auto eol=lf
+*.png binary
+*.ico binary
+*.iss text eol=crlf
+*.bat text eol=crlf
+*.cmd text eol=crlf
+package-lock.json linguist-generated
+Cargo.lock linguist-generated

@@ -1,0 +1,29 @@
+{
+  "name": "windows-app-manager",
+  "license": "MIT",
+  "repository": "github:tribaxat/Windows-App-Manager",
+  "version": "0.1.1",
+  "private": true,
+  "type": "module",
+  "scripts": {
+    "dev": "vite",
+    "build": "tsc --noEmit && vite build",
+    "tauri": "tauri",
+    "icons": "tauri icon brand.svg -o src-tauri/icons",
+    "test": "node --experimental-strip-types --test tests/*.test.mjs"
+  },
+  "dependencies": {
+    "@tauri-apps/api": "^2",
+    "react": "^19",
+    "react-dom": "^19",
+    "lucide-react": "^0.577.0"
+  },
+  "devDependencies": {
+    "@tauri-apps/cli": "^2",
+    "@types/react": "^19",
+    "@types/react-dom": "^19",
+    "vite": "^7",
+    "typescript": "^5.9.3",
+    "@vitejs/plugin-react": "^5"
+  }
+}

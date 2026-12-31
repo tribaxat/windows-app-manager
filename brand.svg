@@ -1,0 +1,19 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 480 480" width="512" height="512">
+  <title>Sentinel</title>
+  <defs>
+    <linearGradient id="ring" x1="74" y1="38" x2="385" y2="425" gradientUnits="userSpaceOnUse">
+      <stop stop-color="#A349E9"/>
+      <stop offset=".52" stop-color="#842ED5"/>
+      <stop offset="1" stop-color="#B552F3"/>
+    </linearGradient>
+    <linearGradient id="plum" x1="182" y1="144" x2="263" y2="445" gradientUnits="userSpaceOnUse">
+      <stop stop-color="#471057"/>
+      <stop offset="1" stop-color="#300638"/>
+    </linearGradient>
+  </defs>
+  <!-- The return arrow forms the right ear. -->
+  <path fill="url(#ring)" d="M316 15 414 66 318 148 322 107C244 99 176 122 126 171C172 194 222 213 241 265C260 217 336 195 387 131C425 166 447 215 447 264C447 375 356 465 241 465C126 465 33 374 33 261C33 226 45 191 66 165L58 62 136 105C190 67 255 46 323 53Z"/>
+  <path fill="url(#plum)" d="M58 62C76 114 99 150 126 171C172 194 222 213 241 265C260 217 336 195 387 131C421 181 427 262 396 323C365 385 305 426 237 426C146 426 73 352 73 262C73 234 79 208 91 185Z"/>
+  <path fill="#FFCB08" d="M118 211 146 226A25 25 0 1 0 190 249L209 267A55 55 0 1 1 118 211ZM363 211 335 226A25 25 0 1 1 291 249L272 267A55 55 0 1 0 363 211Z"/>
+  <path fill="#FFFAEF" d="M213 292H268L241 347Z"/>
+</svg>

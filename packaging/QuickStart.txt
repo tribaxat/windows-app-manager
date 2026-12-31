@@ -1,0 +1,16 @@
+Windows App Manager
+
+Open app-manager-rust.exe on Windows 11 x64 with WebView2 and App Installer.
+Keep the checker, DLLs and notices in this folder.
+
+The first check builds your inventory. Choose Updates to review proposed
+changes, or Find apps to search WinGet. Checks never install software.
+Daily checks are optional. Disable them before moving a portable copy.
+
+Guide
+https://github.com/tribaxat/Windows-App-Manager/blob/main/docs/USER-GUIDE.md
+
+Source and release notes
+https://github.com/tribaxat/Windows-App-Manager
+
+See LICENSE.txt, ThirdPartyNotices.txt and WinGet-NOTICE.txt for terms.

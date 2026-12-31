@@ -1,0 +1,34 @@
+name: Bug report
+description: Report a reproducible problem in Windows App Manager.
+labels: [bug]
+body:
+  - type: markdown
+    attributes:
+      value: |
+        Remove usernames, private paths, tokens and real inventory files. For security issues, follow the [security policy](https://github.com/tribaxat/Windows-App-Manager/security/policy).
+  - type: input
+    id: environment
+    attributes:
+      label: App version, Windows build and installation type
+      placeholder: 0.1.1, Windows 11 x64, portable
+    validations:
+      required: true
+  - type: input
+    id: provider
+    attributes:
+      label: Affected source or screen
+      placeholder: WinGet, Find apps
+  - type: textarea
+    id: steps
+    attributes:
+      label: How can we reproduce the problem?
+      description: Include the smallest set of steps and a public package ID if relevant.
+    validations:
+      required: true
+  - type: textarea
+    id: outcome
+    attributes:
+      label: What did you expect and what happened?
+      description: Include any redacted error text or a screenshot with private details hidden.
+    validations:
+      required: true

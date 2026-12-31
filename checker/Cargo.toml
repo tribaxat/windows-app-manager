@@ -1,0 +1,12 @@
+[package]
+name="app-manager-checker"
+version.workspace = true
+edition.workspace = true
+license.workspace = true
+repository.workspace = true
+publish = false
+
+[dependencies]
+inventory = {path="../inventory"}
+anyhow = "1"
+serde_json = "1"
