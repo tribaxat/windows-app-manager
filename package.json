@@ -1,7 +1,7 @@
 {
   "name": "windows-app-manager",
   "license": "MIT",
-  "repository": "github:tribaxat/Windows-App-Manager",
+  "repository": "github:tribaxat/windows-app-manager",
   "version": "0.1.1",
   "private": true,
   "type": "module",

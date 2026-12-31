@@ -6,7 +6,7 @@ members = ["inventory","src-tauri","checker"]
 version = "0.1.1"
 edition = "2024"
 license = "MIT"
-repository = "https://github.com/tribaxat/Windows-App-Manager"
+repository = "https://github.com/tribaxat/windows-app-manager"
 
 [profile.release]
 strip = true

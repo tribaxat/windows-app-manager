@@ -5,7 +5,7 @@ body:
   - type: markdown
     attributes:
       value: |
-        Remove usernames, private paths, tokens and real inventory files. For security issues, follow the [security policy](https://github.com/tribaxat/Windows-App-Manager/security/policy).
+        Remove usernames, private paths, tokens and real inventory files. For security issues, follow the [security policy](https://github.com/tribaxat/windows-app-manager/security/policy).
   - type: input
     id: environment
     attributes:

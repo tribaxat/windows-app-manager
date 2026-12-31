@@ -1,7 +1,7 @@
 # <img src="brand.svg" alt="" width="40" align="left"> Windows App Manager
 
 [![Windows 11 x64](https://img.shields.io/badge/Windows_11-x64-51216d?style=for-the-badge)](#getting-started)
-[![Preview builds](https://img.shields.io/badge/Preview-builds-7c2bc0?style=for-the-badge)](https://github.com/tribaxat/Windows-App-Manager/releases)
+[![Preview builds](https://img.shields.io/badge/Preview-builds-7c2bc0?style=for-the-badge)](https://github.com/tribaxat/windows-app-manager/releases)
 [![User guide](https://img.shields.io/badge/User-guide-51405e?style=for-the-badge)](docs/USER-GUIDE.md)
 [![License MIT](https://img.shields.io/badge/License-MIT-ffcb08?style=for-the-badge&labelColor=40104e)](LICENSE)
 
@@ -27,7 +27,7 @@ You need **Windows 11 x64** and the [WebView2 Runtime](https://developer.microso
 
 ### Quick Start
 
-1. Open [Releases](https://github.com/tribaxat/Windows-App-Manager/releases) and download **Windows-App-Manager-Setup-x64.exe** from a published preview. If no build is available yet, [build from source](CONTRIBUTING.md#build-on-windows).
+1. Open [Releases](https://github.com/tribaxat/windows-app-manager/releases) and download **Windows-App-Manager-Setup-x64.exe** from a published preview. If no build is available yet, [build from source](CONTRIBUTING.md#build-on-windows).
 2. Run the installer. Choose whether to check daily while signed in.
 3. Open **All apps** and let the first check finish. Open **Updates**, select the apps you want and review the proposed versions.
 4. Confirm your selection. **Activity** shows which changes were verified, skipped or still need attention.
@@ -40,7 +40,7 @@ You need **Windows 11 x64** and the [WebView2 Runtime](https://developer.microso
 <details>
 <summary>Run the portable version</summary>
 
-1. Download **Windows-App-Manager-Portable-x64.zip** from [Releases](https://github.com/tribaxat/Windows-App-Manager/releases).
+1. Download **Windows-App-Manager-Portable-x64.zip** from [Releases](https://github.com/tribaxat/windows-app-manager/releases).
 2. Extract the entire archive. Open `app-manager-rust.exe` in the extracted folder.
 3. Keep the checker and both DLLs beside it. Disable scheduled checks before moving the folder.
 
@@ -54,8 +54,8 @@ The portable build still keeps your inventory and preferences in your Windows pr
 Install the [build prerequisites](CONTRIBUTING.md#build-on-windows), then run these commands in PowerShell 7.
 
 ```powershell
-git clone https://github.com/tribaxat/Windows-App-Manager.git
-Set-Location Windows-App-Manager
+git clone https://github.com/tribaxat/windows-app-manager.git
+Set-Location windows-app-manager
 .\packaging\Build.ps1
 ```
 
@@ -110,7 +110,7 @@ The first proposed feature is **Move to a new PC**. Export your WinGet apps befo
 
 ## Community & Contributions
 
-- [Report a bug or request a feature](https://github.com/tribaxat/Windows-App-Manager/issues/new/choose). Remove private paths and application lists from reports.
+- [Report a bug or request a feature](https://github.com/tribaxat/windows-app-manager/issues/new/choose). Remove private paths and application lists from reports.
 - [Contribute](CONTRIBUTING.md) with a fix, test case or documentation change.
 - [Report a security concern](SECURITY.md) privately.
 

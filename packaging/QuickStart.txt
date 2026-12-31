@@ -8,9 +8,9 @@ changes, or Find apps to search WinGet. Checks never install software.
 Daily checks are optional. Disable them before moving a portable copy.
 
 Guide
-https://github.com/tribaxat/Windows-App-Manager/blob/main/docs/USER-GUIDE.md
+https://github.com/tribaxat/windows-app-manager/blob/main/docs/USER-GUIDE.md
 
 Source and release notes
-https://github.com/tribaxat/Windows-App-Manager
+https://github.com/tribaxat/windows-app-manager
 
 See LICENSE.txt, ThirdPartyNotices.txt and WinGet-NOTICE.txt for terms.
